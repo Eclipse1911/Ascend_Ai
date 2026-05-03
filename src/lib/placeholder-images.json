@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract futuristic AI nodes",
+      "imageUrl": "https://picsum.photos/seed/ai-hero/1200/800",
+      "imageHint": "ai future"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Portrait of a young professional",
+      "imageUrl": "https://picsum.photos/seed/user1/200/200",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Portrait of a graduate student",
+      "imageUrl": "https://picsum.photos/seed/user2/200/200",
+      "imageHint": "person happy"
+    },
+    {
+      "id": "dashboard-preview",
+      "description": "SaaS dashboard mockup",
+      "imageUrl": "https://picsum.photos/seed/dashboard/800/600",
+      "imageHint": "dashboard software"
+    }
+  ]
 }
